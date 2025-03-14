@@ -21,4 +21,6 @@ Wanneer de camera op de gameplay camera positie zit begint de timer met aftellen
 ### NPC Movement C# Script
 Terwijl jij op de map rondloopt, lopen er ook NPC's rond. Ze lopen rond met behulp van een NavMesh, hiermee kunnen ze zien waar ze overal kunnen lopen. Ik gebruik ook een waypoint system voor de NPC, telkens als ze net voor hun eindbestemming van een waypoint komen te staan pakken ze een nieuwe waypoint uit en lopen zij daarheen. Dit gaat dan telkens zo door tot het einde van de game.
 
+![NPCMovementFinalized](https://github.com/user-attachments/assets/1bc56556-4521-4ac4-8458-501d169cb8d1)
+
 ## Tom C# scripts
