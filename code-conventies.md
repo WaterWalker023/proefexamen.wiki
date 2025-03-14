@@ -3,5 +3,5 @@
 1. alleen `public` gebruiken voor unityevents
 2. als een ander script bij een var moet gebruik getter setters
 3. geen `debug.log` in Pull request/Main Branch
-4. non `serializefield` vars are camel case
-5. `serializefield` vars are pascal case
+4. non `serializefield` vars are camel case  `ThisIsATestVar`
+5. `serializefield` vars are pascal case `thisIsATestVar`
