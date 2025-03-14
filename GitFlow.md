@@ -25,7 +25,7 @@ herhaal dit tot alles werkt en de conventies volgt
 
 - conflicten worden opgelost door te kijken wat de oorzaak is en als die niet tezien is bijvoolbeeld bij een secene word de main of Final versie gebruikt
 
-#commits:
+# commits:
 
 <Type> [Scope]: Subject
 
