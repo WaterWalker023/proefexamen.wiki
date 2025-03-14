@@ -24,3 +24,5 @@ Terwijl jij op de map rondloopt, lopen er ook NPC's rond. Ze lopen rond met behu
 ![NPCMovementFinalized](https://github.com/user-attachments/assets/1bc56556-4521-4ac4-8458-501d169cb8d1)
 
 ## Tom C# scripts
+
+## Mauro C# scripts
