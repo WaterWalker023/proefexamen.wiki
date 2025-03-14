@@ -14,4 +14,4 @@ je hebt een timer die je altijd kan zien
 als je E clickt op een npc kan je er tegen praten en dan vragen stellen
 
 ## vragen stelen 
-door een unityevent word een popup box geopend waar je in kan typen en de dingen die chatgpt terug zeggen kan leezen
+door een unityevent word een popup box geopend waar je in kan typen en de dingen die chatgpt terug zeggen kan lezen
