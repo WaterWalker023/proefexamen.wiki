@@ -24,3 +24,25 @@ herhaal dit tot alles werkt en de conventies volgt
 - zodra een feature nodig is op Final test/before sprint word er een pull request aangemaakt en nagekeken door de gitmaster voor
 
 - conflicten worden opgelost door te kijken wat de oorzaak is en als die niet tezien is bijvoolbeeld bij een secene word de main of Final versie gebruikt
+
+#commits:
+
+<Type> [Scope]: Subject
+
+Type:
+- Art: Alles wat met art te maken heeft (textures, models, materials)
+- Rendering: Aanpassingen/Aanmaken van shaders/lighting builds
+- Scene: Alle veranderingen aan een scene/level (ook creatie)
+- Feat: Nieuwe feature
+- Fix: Aanpassing aan code die een probleem oplost
+- Project: Aanpassing aan Project settings/plugins
+- Refactor: Code optimalisatie/restructure
+
+Scope:
+- Wat er aangepast/toegevoegd wordt.
+
+Subject:
+- Korte uitleg over wat er aangemaakt/veranderd is.
+
+Voorbeeld:
+<Art> [Player]: Added eyes to character material.
