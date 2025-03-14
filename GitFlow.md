@@ -10,17 +10,17 @@ herhaal dit tot alles werkt en de conventies volgt
 5. dan kijkt tom of er merge conflict zijn en lost ze dan op
 6. als dat allemaal gedaan is word de pull request in main gedaan
 
-# branches:/
-## Standart branches zijn:/
--Main: waar de final versie van het project komt te staan
+# branches: /
+## Standart branches zijn: /
+- Main: waar de final versie van het project komt te staan
 
--Final test/before sprint: waar feature branches naar toe gemerged worden en waar fixes gemaakt worden
+- Final test/before sprint: waar feature branches naar toe gemerged worden en waar fixes gemaakt worden
 
--art: hier word alle art opgezet zodra het klaar is word het naar de dev branched gepulled zodat het geïmplementeerd kan worden
+- art: hier word alle art opgezet zodra het klaar is word het naar de dev branched gepulled zodat het geïmplementeerd kan worden
 
-## normalle branches:/
--elke grote feature krijg zijn eigen branch met de naam origin/[feature name]
+## normalle branches: /
+- elke grote feature krijg zijn eigen branch met de naam origin/[feature name]
 
--zodra een feature nodig is op Final test/before sprint word er een pull request aangemaakt en nagekeken door de gitmaster voor
+- zodra een feature nodig is op Final test/before sprint word er een pull request aangemaakt en nagekeken door de gitmaster voor
 
--conflicten worden opgelost door te kijken wat de oorzaak is en als die niet tezien is bijvoolbeeld bij een secene word de main of Final versie gebruikt
+- conflicten worden opgelost door te kijken wat de oorzaak is en als die niet tezien is bijvoolbeeld bij een secene word de main of Final versie gebruikt
