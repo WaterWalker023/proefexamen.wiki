@@ -17,3 +17,5 @@ Wanneer je op "Escape" drukt, word de game gepauzeerd. Time.timescale word op 0 
 Wanneer de camera op de gameplay camera positie zit begint de timer met aftellen. Hierdoor kan je checken hoeveel tijd je hebt om je pen pal te vinden.
 
 ![TimerImproved](https://github.com/user-attachments/assets/7b60ba4b-ac46-4769-a5ba-84919fc71760)
+
+## Tom C# scripts
